@@ -8,3 +8,4 @@ tsconfig.tsbuildinfo
 .tmp-render-test.pdf
 
 .agents/
+.impeccable.md

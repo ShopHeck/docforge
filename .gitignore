@@ -6,3 +6,5 @@ pnpm-debug.log
 
 tsconfig.tsbuildinfo
 .tmp-render-test.pdf
+
+.agents/

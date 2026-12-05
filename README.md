@@ -1,5 +1,31 @@
 # DocForge
 
+A multi-tenant document rendering API and SaaS platform built with Next.js, TypeScript, Prisma, and Redis.
+
+DocForge turns structured JSON data and versioned HTML/CSS + Handlebars templates into production business documents via a single REST endpoint or batch queue.
+
+## Pipeline
+
+`JSON Payload + Template Schema → Render Cache / Batch Queue → Document Output → Webhook Delivery`
+
+## Core Capabilities
+
+| Area | What's Built |
+|---|---|
+| **Rendering API** | Versioned REST endpoints (`/api/v1/render`, `/api/v1/render/batch`), OpenAPI spec, render caching, and downloadable render history |
+| **Template System** | Interactive code editor, custom CSS, variable schema validation, template versioning, forkable marketplace, and 9 built-in business templates (invoices, NDAs, quotes, SOWs, contracts, pay stubs, timesheets, packing slips, status reports) |
+| **Multi-Tenant SaaS** | NextAuth authentication, scoped API keys, team workspaces with invites, role controls, and Stripe checkout/billing portal |
+| **Reliability & Ops** | Redis-backed rate limiting and batch queues, webhook delivery with automated retries, usage alerts, Sentry monitoring, Vitest test suite, GitHub Actions CI, and Docker/Railway deployment |
+
+## Tech Stack
+
+- **App & API:** Next.js, TypeScript, Tailwind CSS, Handlebars, OpenAPI
+- **Data & Queues:** Prisma, Redis
+- **Auth & Billing:** NextAuth, Stripe
+- **Testing & Infra:** Vitest, Sentry, GitHub Actions, Docker, Railway
+
+# DocForge
+
 DocForge is a premium document generation API SaaS for teams that need to turn stored HTML or Handlebars templates into PDFs on demand. It includes authenticated dashboard access, API key-based template management, PDF rendering, and monthly usage enforcement by subscription tier.
 
 ## Setup
